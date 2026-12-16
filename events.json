@@ -1,5 +1,19 @@
 { "events": [
 {
+  "id": "toque-leyendas-al-atardecer-la-sigua-cafe-pres",
+  "type": "toque",
+  "title": "🌅✨ LEYENDAS al ATARDECER — La Sigua Café presenta: Coffee Session 2 / Edición Navideña 🎄",
+  "date": "2026-12-20",
+  "time": "5:00 PM",
+  "description": "Hay atardeceres que se cuentan, y otros que se sienten.\n\nEste domingo nos vemos en La Sigua Café para una tarde de música que se siente y de historias que se escuchan, ambiente navideño, el café caliente y el sol despidiendose del día.\n\n🎧 TheGeco\nDeep-House | Chill-Hop | Lo-Fi House\n\n📅 Domingo 20 de diciembre 2026\n🕔 5:00 PM\n📍 La Sigua Café — Antiguo Cuscatlán, San Salvador, El Salvador\n\nVenite con tu gente, traé tu leyenda. Nosotros ponemos el atardecer.",
+  "image": "img-ev/af01.jpg",
+  "link": "https://www.facebook.com/lasiguacafe",
+  "status": "confirmado",
+  "venue": "La Sigua Cafe - Antiguo La Libertad Este, El Salvador",
+  "dj": "TheGeco"
+},
+  
+{
   "id": "toque-panama-crossroads-5th-edition-festival-m",
   "type": "toque",
   "title": "Panama Crossroads 5th Edition (Festival Musical)",
